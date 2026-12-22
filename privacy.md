@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Interlude Privacy Policy
+permalink: /privacy
 ---
 
 ## Interlude Privacy Policy
