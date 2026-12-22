@@ -2,6 +2,8 @@
 layout: default
 title: Interlude Support
 ---
+# Interlude Support
+
 ## Contact
 
 Need help setting up app blocking, Screen Time permissions, or have feedback? Reach out anytime at [interlude.support@gmail.com](mailto:interlude.support@gmail.com)
