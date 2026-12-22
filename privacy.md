@@ -4,7 +4,7 @@ title: Interlude Privacy Policy
 permalink: /privacy
 ---
 
-## Interlude Privacy Policy
+# Interlude Privacy Policy
 
 Interlude works without an account. It keeps only the information needed to run the features you use, such as your journal and reflections, photos you choose to add, Screen Time selections and limits, timer and notification preferences, and any PIN protection you set. This information is stored on your device.
 
