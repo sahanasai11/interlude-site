@@ -9,6 +9,8 @@ title: Interlude Support
 
 Need help setting up app blocking, Screen Time permissions, or have feedback? Reach out anytime at [interlude.support@gmail.com](mailto:interlude.support@gmail.com)
 
+For a technical issue, include your iPhone model, iOS version, and what you were trying to do. Keep your PIN and journal entries private.
+
 ## Turn on Screen Time
 Allow Screen Time access during setup and select the apps you want Interlude to interrupt. If you skipped setup, open Settings in Interlude and choose Add apps. You can manage Interlude’s access in Screen Time in the iPhone Settings app.
 
